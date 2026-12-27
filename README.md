@@ -1,4 +1,6 @@
-# HciLab-workbench
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="HciLab-workbench — Interface design and usability labs">
+</h1>
 
 <p align="center">
 
