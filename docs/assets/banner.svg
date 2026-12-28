@@ -1,8 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d"><title id="t">HciLab-workbench</title><desc id="d">A dimensional green pointer meets a glass touch surface, a visual metaphor for human-computer interaction and interface design.</desc>
-<defs><linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#f0f7ec"/><stop offset=".55" stop-color="#e4efe3"/><stop offset="1" stop-color="#bad7c5"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fafff7" stop-opacity=".92"/><stop offset=".45" stop-color="#e5f5ec" stop-opacity=".55"/><stop offset="1" stop-color="#6da58d" stop-opacity=".52"/></linearGradient><linearGradient id="green" x2=".9" y2="1"><stop stop-color="#b4f7b9"/><stop offset=".28" stop-color="#56be84"/><stop offset=".65" stop-color="#207349"/><stop offset="1" stop-color="#0f3829"/></linearGradient><radialGradient id="glow"><stop stop-color="#f3ffd2" stop-opacity=".88"/><stop offset=".27" stop-color="#87fbb1" stop-opacity=".45"/><stop offset="1" stop-color="#63e89f" stop-opacity="0"/></radialGradient><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#bg)"/><path d="M663-30 1200-30V320H818c-122-74-174-199-155-350Z" fill="#c5e2ce" opacity=".8"/>
-<ellipse cx="897" cy="265" rx="256" ry="22" fill="#315544" opacity=".15"/>
-<g transform="translate(896 160) rotate(-20) scale(.90)"><path d="M-213-94H208V100H-213Z" fill="#386c56" opacity=".13" transform="translate(8 17)"/><rect x="-215" y="-97" width="430" height="198" rx="21" fill="#3e6957"/><rect x="-215" y="-104" width="430" height="198" rx="21" fill="url(#glass)" stroke="#fff" stroke-width="2.5"/><rect x="-198" y="-88" width="396" height="167" rx="12" fill="#91b7a9" fill-opacity=".19" stroke="#fff" stroke-opacity=".68"/><path d="M-187-76H116L-56 64H-187Z" fill="#fff" opacity=".17"/><circle cx="-145" cy="19" r="96" fill="url(#glow)"/><g fill="none" stroke="#4b9c69"><circle cx="-145" cy="19" r="25" stroke-width="2.5" opacity=".85"/><circle cx="-145" cy="19" r="45" stroke-width="2" opacity=".62"/><circle cx="-145" cy="19" r="65" stroke-width="1.5" opacity=".35"/></g><circle cx="-145" cy="19" r="7" fill="#fafff3"/></g>
-<g transform="translate(891 171) rotate(14) scale(.92)"><path d="M-105-99 109 12 22 23 54 87 16 109-19 39-73 102Z" fill="#163f30" transform="translate(12 13)"/><path d="M-105-99 109 12 22 23 54 87 16 109-19 39-73 102Z" fill="url(#green)" stroke="#e4ffe3" stroke-width="2.3"/><path d="M-105-99-73 102-19 39 16 109l38-22-38 9-39-76-48 57Z" fill="#0b4c37" opacity=".55"/><path d="M-96-84 88 11 19 19" stroke="#d5ffda" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<path d="M756 47h16m-8-8v16m326 220h18m-9-9v18" stroke="#58856d" stroke-width="1.6" opacity=".6"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="50" y="143" font-size="76" font-weight="900" letter-spacing="-3.5" fill="#184d35">HciLab</text><text x="53" y="211" font-size="65" font-weight="850" letter-spacing="-3" fill="#276e48">workbench</text><text x="56" y="253" font-size="25" fill="#355a41">Explore how people interact with technology.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">HciLab-workbench</title>
+  <desc id="d">A student dashboard adapts from a desktop browser to a phone, with the same chart and navigation controls.</desc>
+  <path fill="#ffdfc8" d="M0 0h1200v300H0z"/>
+  <g font-family="Arial, sans-serif" fill="#351f42">
+    <text x="42" y="139" font-size="67" font-weight="bold" letter-spacing="-3">HciLab-workbench</text>
+    <text x="47" y="193" font-size="30">Interface design and usability labs</text>
+  </g>
+  <g stroke="#351f42" stroke-width="5" stroke-linejoin="round">
+    <rect x="701" y="47" width="360" height="210" rx="14" fill="#351f42"/>
+    <rect x="692" y="37" width="360" height="210" rx="14" fill="#fffaf0"/>
+    <path fill="#bb9bfa" d="M692 77h360v-26q0-14-14-14H706q-14 0-14 14z"/>
+    <path d="M711 57h10m8 0h10m8 0h10M789 77v170M710 110h59m-59 28h44m-44 28h54m-54 28h37"/>
+    <rect x="1009" y="86" width="142" height="196" rx="19" fill="#351f42"/>
+    <rect x="1002" y="79" width="142" height="196" rx="19" fill="#fffaf0"/>
+    <path d="M1019 102h22m-22 10h22m15 143h34M810 107h103"/>
+    <path fill="#ff754d" d="M815 218v-48h36v48zM869 218v-78h36v78zM923 218v-62h36v62zM1025 221v-40h21v40zM1062 221v-67h21v67zM1099 221v-54h21v54z"/>
+    <path fill="#bb9bfa" d="M619 151l106 57-44 9 20 37-23 12-20-39-31 29z"/>
+  </g>
+</svg>
